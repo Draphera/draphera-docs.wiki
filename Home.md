@@ -1,16 +1,16 @@
 # Draphera Documentation
 
-Welcome to the official technical documentation of the Draphera ecosystem and the VISION project.
+Welcome to the official technical documentation for the Draphera ecosystem and the VISION platform.
 
-This wiki collects analyses of industry file formats, CAD interoperability behaviors, legacy workflow issues, and internal specifications.  
-Its purpose is to provide a clear, structured reference for understanding how different systems in the fashion and manufacturing industry exchange and interpret data.
+This Wiki provides structured, authoritative references on industry file formats, CAD interoperability behaviors, legacy workflow considerations and internal engineering specifications.  
+Its purpose is to offer a clear and reliable foundation for understanding how patternmaking and manufacturing systems exchange, interpret and validate technical data.
 
 ---
 
-## 📘 Main Sections
+## Main Sections
 
-### **File Formats**
-Technical notes, structure, and interoperability details for the most common formats used in cutting, plotting, and CAD workflows.
+### File Formats
+Technical notes, structural details and interoperability considerations for the most widely used formats in cutting, plotting and CAD workflows.
 
 - HPGL  
 - DXF AAMA  
@@ -20,49 +20,49 @@ Technical notes, structure, and interoperability details for the most common for
 
 ---
 
-### **CAD Compatibility**
-Documentation on how different CAD systems interpret formats, including legacy behaviors, fallback logic, and common issues.
+### CAD Compatibility
+Documentation on how different CAD systems interpret and process industry formats, including legacy behaviors and common fallback logic.
 
 - Legacy CAD notes  
-- Common problems  
+- Common issues  
 - Interpretation differences  
 
 ---
 
-### **VISION Project**
-Technical insights and internal notes about Draphera’s next‑generation engine for reading, interpreting, and validating industry formats.
+### VISION Project
+Technical insights into Draphera’s next‑generation engine for reading, interpreting and validating patternmaking formats.
 
 - Architecture  
-- Goals  
+- Objectives  
 - Roadmap  
 - Technical notes  
 
 ---
 
-### **Support & Contribution**
-Guidelines for reporting issues, sharing files for analysis, and contributing to the documentation.
+### Support & Contribution
+Guidelines for reporting issues, submitting sample files and contributing to the documentation.
 
 - How to report a problem  
-- How to submit sample files  
+- How to submit files for analysis  
 - Contribution guidelines (coming soon)  
 
 ---
 
-## 🌍 Italian Documentation
-The Italian version of this documentation is available under:
+## Italian Documentation
 
-👉 `/it` section of the Wiki
+The Italian version of this documentation is available in the `/it` section of the Wiki.
 
 ---
 
-## 🔖 License
+## License
+
 This documentation is released under the **Creative Commons Attribution 4.0 International (CC BY 4.0)** license.  
-Plaintext legal code:  
+Legal text:  
 https://creativecommons.org/licenses/by/4.0/legalcode.txt
 
 ---
 
-## 📬 Contact
-For technical questions or collaboration inquiries:  
-**info@draphera.com**
+## Contact
 
+For technical inquiries or collaboration:  
+**info@draphera.com**
