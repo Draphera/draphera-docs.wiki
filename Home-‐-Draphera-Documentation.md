@@ -1,4 +1,4 @@
-## Welcome to the official technical documentation for the Draphera ecosystem and the VISION platform.
+Welcome to the official technical documentation for the Draphera ecosystem and the VISION platform.
 
 This Wiki provides structured, authoritative references on industry file formats, CAD interoperability behaviors, legacy workflow considerations and internal engineering specifications.  
 Its purpose is to offer a clear and reliable foundation for understanding how patternmaking and manufacturing systems exchange, interpret and validate technical data.
