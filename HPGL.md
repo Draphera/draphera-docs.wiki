@@ -1,4 +1,4 @@
-# HPGL for Apparel (PLT)
+# HPGL for Apparel
 
 ## Scope of This Document
 This documentation focuses **exclusively on the HPGL subset used in the apparel and fashion CAD industry** for **geometric output** (outlines, internal lines, notches, drill holes, markers, etc.).  
