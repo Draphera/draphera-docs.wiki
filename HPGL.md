@@ -64,41 +64,42 @@ _(HP‑GL commands, but excluded from apparel geometry)_
 ### Draphera HP‑GL Support Table
 _Support status for VISION/BEAST in apparel workflows_
 
-Command	Support	Notes	Apparel Relevance
-IN	✔ Full	Resets state	Always present
-DF	✔ Full	Normalizes defaults	Common
-PG	✔ Full	Page boundary	Frequent
-SP	✔ Full	Semantic layers	Crucial
-PA	✔ Full	Absolute mode	Core geometry
-PR	✔ Partial	Auto‑converted to PA	Legacy CADs
-IP	✖ Ignored	Digitizing only	Not used
-IW	✖ Ignored	Input window	Not used
-SC	✔ Partial	Unit detection	Vendor‑specific
-PU	✔ Full	Movement	Core
-PD	✔ Full	Drawing	Core
-VS	✔ Partial	Cutter speed	Rare
-LT	✔ Partial	Semantic hint	Vendor‑dependent
-PW	✔ Partial	Normalized/ignored	Rare
-CI	✔ Full	Drill holes	Crucial
-AA	✔ Full	Arc geometry	Common
-AR	✔ Partial	Converted to AA	Less common
-EA	✔ Full	Bounding boxes	Some CADs
-RA	✔ Partial	Treated as EA	Rare
-LB	✖ Ignored	Text	Excluded
-SI	✖ Ignored	Text	Excluded
-SL	✖ Ignored	Text	Excluded
-DI	✖ Ignored	Text	Excluded
-CP	✖ Ignored	Text	Excluded
-DT	✖ Ignored	Text	Excluded
-FT	✖ Ignored	Fill	Not used
-FP	✖ Ignored	Fill	Not used
-PM	✖ Ignored	Polygon mode	Not used
-EP	✖ Ignored	Edge polygon	Not used
-PT	✖ Ignored	Pen thickness	Device‑specific
-OH	✖ Ignored	Hard clip	Not relevant
-OP	✖ Ignored	Output P1/P2	Not relevant
-OW	✖ Ignored	Output window	Not relevant
-CO	✔ Partial	Logged but ignored	Sometimes present
-RQ	✖ Ignored	Status request	Not used
-RS	✖ Ignored	State request	Not used
-WG	✖ Ignored	Write graphics	
+| Command | Support     | Notes                | Apparel Relevance   |
+|---------|-------------|----------------------|----------------------|
+| IN      | ✔ Full      | Resets state         | Always present       |
+| DF      | ✔ Full      | Normalizes defaults  | Common               |
+| PG      | ✔ Full      | Page boundary        | Frequent             |
+| SP      | ✔ Full      | Semantic layers      | Crucial              |
+| PA      | ✔ Full      | Absolute mode        | Core geometry        |
+| PR      | ✔ Partial   | Auto‑converted to PA | Legacy CADs          |
+| IP      | ✖ Ignored   | Digitizing only      | Not used             |
+| IW      | ✖ Ignored   | Input window         | Not used             |
+| SC      | ✔ Partial   | Unit detection       | Vendor‑specific      |
+| PU      | ✔ Full      | Movement             | Core                 |
+| PD      | ✔ Full      | Drawing              | Core                 |
+| VS      | ✔ Partial   | Cutter speed         | Rare                 |
+| LT      | ✔ Partial   | Semantic hint        | Vendor‑dependent     |
+| PW      | ✔ Partial   | Normalized/ignored   | Rare                 |
+| CI      | ✔ Full      | Drill holes          | Crucial              |
+| AA      | ✔ Full      | Arc geometry         | Common               |
+| AR      | ✔ Partial   | Converted to AA      | Less common          |
+| EA      | ✔ Full      | Bounding boxes       | Some CADs            |
+| RA      | ✔ Partial   | Treated as EA        | Rare                 |
+| LB      | ✖ Ignored   | Text                 | Excluded             |
+| SI      | ✖ Ignored   | Text                 | Excluded             |
+| SL      | ✖ Ignored   | Text                 | Excluded             |
+| DI      | ✖ Ignored   | Text                 | Excluded             |
+| CP      | ✖ Ignored   | Text                 | Excluded             |
+| DT      | ✖ Ignored   | Text                 | Excluded             |
+| FT      | ✖ Ignored   | Fill                 | Not used             |
+| FP      | ✖ Ignored   | Fill                 | Not used             |
+| PM      | ✖ Ignored   | Polygon mode         | Not used             |
+| EP      | ✖ Ignored   | Edge polygon         | Not used             |
+| PT      | ✖ Ignored   | Pen thickness        | Device‑specific      |
+| OH      | ✖ Ignored   | Hard clip            | Not relevant         |
+| OP      | ✖ Ignored   | Output P1/P2         | Not relevant         |
+| OW      | ✖ Ignored   | Output window        | Not relevant         |
+| CO      | ✔ Partial   | Logged but ignored   | Sometimes present    |
+| RQ      | ✖ Ignored   | Status request       | Not used             |
+| RS      | ✖ Ignored   | State request        | Not used             |
+| WG      | ✖ Ignored   | Write graphics       | Not used             |
