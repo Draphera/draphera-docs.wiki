@@ -10,7 +10,8 @@ Its purpose is to offer a clear and reliable foundation for understanding how pa
 ### File Formats
 Technical notes, structural details and interoperability considerations for the most widely used formats in cutting, plotting and CAD workflows.
 
-- HPGL  
+- [HPGL](https://github.com/Draphera/draphera-docs/wiki/HPGL)
+- HPGL2
 - DXF AAMA  
 - DXF ASTM  
 - ISO / G‑code  
