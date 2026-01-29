@@ -18,5 +18,6 @@ Each Bible includes:
 
 ---
 
+## Available Bibles
 * **HP‑GL / HP‑GL/2 Unified Bible** 
 A complete, consolidated specification covering both HP‑GL and HP‑GL/2, including mixed‑mode behavior, device variability, command semantics, and Draphera’s unified normalization model.
